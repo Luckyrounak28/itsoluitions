@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Lucknow IT Solution | Our Recent Work & Projects</title>
+    <meta name="description" content="Explore our portfolio showcasing successful mobile apps, web development projects, digital marketing campaigns, and technology solutions.">
+    <meta name="keywords" content="portfolio, projects, case studies, mobile apps, web development, digital marketing, IT solutions">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B5CF6',
+                        secondary: '#06B6D4',
+                        accent: '#10B981',
+                        electric: '#3B82F6',
+                        neon: '#F59E0B',
+                        dark: '#0F0F23',
+                        'dark-light': '#1A1A2E'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'space': ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/advanced-style.css">
+</head>
+<body class="bg-dark text-white font-inter">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-dark/80 backdrop-blur-lg border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 group">
+                    <div class="relative">
+                        <div class="w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-xl flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-white font-bold text-xl font-space">L</span>
+                        </div>
+                        <div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-xl opacity-30 group-hover:opacity-60 blur transition-opacity duration-300"></div>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold text-white font-space">Lucknow IT</span>
+                        <div class="text-sm text-secondary font-medium">Solution</div>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-primary transition-colors duration-300">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-primary transition-colors duration-300">Services</a>
+                    <a href="portfolio.html" class="text-primary font-semibold">Portfolio</a>
+                    <a href="careers.html" class="text-gray-300 hover:text-primary transition-colors duration-300">Careers</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-primary transition-colors duration-300">Contact</a>
+                    <a href="contact.html" class="bg-gradient-to-r from-primary to-secondary hover:from-secondary hover:to-primary px-6 py-3 rounded-full text-white font-semibold transition-all duration-300">Get Quote</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden">
+                    <div class="hamburger-menu">
+                        <span class="bg-gray-300 w-6 h-0.5 mb-1.5 block transition-all duration-300"></span>
+                        <span class="bg-gray-300 w-6 h-0.5 mb-1.5 block transition-all duration-300"></span>
+                        <span class="bg-gray-300 w-6 h-0.5 block transition-all duration-300"></span>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="lg:hidden hidden bg-dark-light/80 backdrop-blur-sm border-t border-primary/20">
+                <div class="px-2 pt-2 pb-3 space-y-1">
+                    <a href="index.html" class="block px-3 py-2 text-gray-300 hover:text-primary">Home</a>
+                    <a href="about.html" class="block px-3 py-2 text-gray-300 hover:text-primary">About</a>
+                    <a href="services.html" class="block px-3 py-2 text-gray-300 hover:text-primary">Services</a>
+                    <a href="portfolio.html" class="block px-3 py-2 text-primary">Portfolio</a>
+                    <a href="careers.html" class="block px-3 py-2 text-gray-300 hover:text-primary">Careers</a>
+                    <a href="contact.html" class="block px-3 py-2 text-gray-300 hover:text-primary">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-28 pb-16 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary/10 to-accent/20"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 font-space">
+                Our <span class="bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent">Portfolio</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto">
+                Showcasing our best work and successful projects across different industries
+            </p>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="py-12 bg-gradient-to-br from-dark-light/30 to-primary/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-4" id="portfolio-filters">
+                <button class="px-6 py-3 bg-gradient-to-r from-primary to-secondary text-white rounded-full font-medium transition-all transform hover:scale-105 active" data-filter="all">
+                    All Projects
+                </button>
+                <button class="px-6 py-3 bg-dark-light/50 backdrop-blur-sm border border-primary/20 text-gray-300 rounded-full font-medium hover:bg-primary/20 hover:text-primary transition-all transform hover:scale-105" data-filter="mobile">
+                    Mobile Apps
+                </button>
+                <button class="px-6 py-3 bg-dark-light/50 backdrop-blur-sm border border-primary/20 text-gray-300 rounded-full font-medium hover:bg-primary/20 hover:text-primary transition-all transform hover:scale-105" data-filter="web">
+                    Web Development
+                </button>
+                <button class="px-6 py-3 bg-dark-light/50 backdrop-blur-sm border border-primary/20 text-gray-300 rounded-full font-medium hover:bg-primary/20 hover:text-primary transition-all transform hover:scale-105" data-filter="ecommerce">
+                    E-commerce
+                </button>
+                <button class="px-6 py-3 bg-dark-light/50 backdrop-blur-sm border border-primary/20 text-gray-300 rounded-full font-medium hover:bg-primary/20 hover:text-primary transition-all transform hover:scale-105" data-filter="marketing">
+                    Digital Marketing
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="py-20 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                
+                <!-- Project 1 - Chakhleindia -->
+                <div class="portfolio-item ecommerce group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-primary to-secondary rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-primary/20 rounded-2xl overflow-hidden group-hover:border-primary/40 transition-all duration-300">
+                        <img src="assets/images/chakhleindia.png" alt="Chakhleindia Food Delivery Website" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3 font-space">Chakhleindia - Food Delivery Website</h3>
+                            <p class="text-gray-300 mb-4">
+                                A dynamic food delivery website built with PHP and MySQL, featuring user registration, restaurant listings, order management, and payment integration for seamless online ordering.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-gradient-to-r from-primary to-secondary text-white rounded-full text-sm">PHP</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-secondary to-accent text-white rounded-full text-sm">MySQL</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-accent to-electric text-white rounded-full text-sm">E-commerce</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-400 text-sm">E-commerce • 2025</span>
+                                <div class="space-x-2">
+                                    <button class="text-primary hover:text-secondary font-medium font-space view-details-btn" data-image="assets/images/chakhleindia.png">View Details →</button>
+                                    <a href="https://chakhleindia.in" target="_blank" class="text-accent hover:text-neon font-medium font-space">View Live →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 - Khanakhazana -->
+                <div class="portfolio-item ecommerce group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-secondary to-accent rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-secondary/20 rounded-2xl overflow-hidden group-hover:border-secondary/40 transition-all duration-300">
+                        <img src="assets/images/khana.jpg" alt="Khanakhazana Food Delivery Website" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3 font-space">Khanakhazana - Food Delivery Website</h3>
+                            <p class="text-gray-300 mb-4">
+                                An intuitive food delivery platform developed using PHP and MySQL, including menu browsing, cart functionality, real-time order tracking, and admin dashboard for restaurant management.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-gradient-to-r from-secondary to-accent text-white rounded-full text-sm">PHP</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-accent to-electric text-white rounded-full text-sm">MySQL</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-electric to-neon text-white rounded-full text-sm">Order Tracking</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-400 text-sm">E-commerce • 2025</span>
+                                <div class="space-x-2">
+                                    <button class="text-primary hover:text-secondary font-medium font-space view-details-btn" data-image="assets/images/khana.jpg">View Details →</button>
+                                    <a href="https://khanakhazana.free.nf" target="_blank" class="text-accent hover:text-neon font-medium font-space">View Live →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 - Desivolt -->
+                <div class="portfolio-item web group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-accent to-electric rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-accent/20 rounded-2xl overflow-hidden group-hover:border-accent/40 transition-all duration-300">
+                        <img src="assets/images/desivolt.jpg" alt="Desivolt Electrical Service Provider Website" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3 font-space">Desivolt - Electrical Service Provider Website</h3>
+                            <p class="text-gray-300 mb-4">
+                                A professional website for electrical services built with PHP and MySQL, offering service booking, customer testimonials, service area maps, and contact form integration.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-gradient-to-r from-accent to-electric text-white rounded-full text-sm">PHP</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-electric to-neon text-white rounded-full text-sm">MySQL</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-neon to-primary text-white rounded-full text-sm">Booking System</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-400 text-sm">Web Application • 2025</span>
+                                <div class="space-x-2">
+                                    <button class="text-primary hover:text-secondary font-medium font-space view-details-btn" data-image="assets/images/desivolt.jpg">View Details →</button>
+                                    <a href="https://desivolt.free.nf" target="_blank" class="text-accent hover:text-neon font-medium font-space">View Live →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 - Job Portal -->
+                <div class="portfolio-item web group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-neon to-primary rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-neon/20 rounded-2xl overflow-hidden group-hover:border-neon/40 transition-all duration-300">
+                        <img src="assets/images/job.jpeg" alt="Job Portal Website" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3 font-space">Job Portal - Career Platform</h3>
+                            <p class="text-gray-300 mb-4">
+                                A robust job portal developed using PHP and MySQL, with job posting, resume upload, search filters, application tracking, and employer dashboard features.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-gradient-to-r from-neon to-primary text-white rounded-full text-sm">PHP</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-primary to-secondary text-white rounded-full text-sm">MySQL</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-secondary to-accent text-white rounded-full text-sm">Job Search</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-400 text-sm">Web Platform • 2025</span>
+                                <div class="space-x-2">
+                                    <button class="text-primary hover:text-secondary font-medium font-space view-details-btn" data-image="assets/images/job.jpeg">View Details →</button>
+                                    <a href="https://jobportal.free.nf" target="_blank" class="text-accent hover:text-neon font-medium font-space">View Live →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 - KthSuccessZone -->
+                <div class="portfolio-item web group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-electric to-neon rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-electric/20 rounded-2xl overflow-hidden group-hover:border-electric/40 transition-all duration-300">
+                        <img src="assets/images/kthsuccesszone.jpg" alt="KthSuccessZone E-learning Platform" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3 font-space">KthSuccessZone - E-learning Platform</h3>
+                            <p class="text-gray-300 mb-4">
+                                A comprehensive e-learning platform built with PHP and MySQL, featuring course management, student progress tracking, interactive quizzes, and video streaming capabilities.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-gradient-to-r from-electric to-neon text-white rounded-full text-sm">PHP</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-neon to-primary text-white rounded-full text-sm">MySQL</span>
+                                <span class="px-3 py-1 bg-gradient-to-r from-primary to-secondary text-white rounded-full text-sm">E-learning</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-400 text-sm">Web Platform • 2025</span>
+                                <div class="space-x-2">
+                                    <button class="text-primary hover:text-secondary font-medium font-space view-details-btn" data-image="assets/images/kthsuccesszone.jpg">View Details →</button>
+                                    <a href="https://kthsuccesszone.free.nf" target="_blank" class="text-accent hover:text-neon font-medium font-space">View Live →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button class="bg-gradient-to-r from-primary to-secondary hover:from-secondary hover:to-primary px-8 py-4 rounded-full text-white font-semibold transition-all transform hover:scale-105 font-space">
+                    Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for View Details -->
+    <div id="image-modal" class="fixed inset-0 bg-dark/80 backdrop-blur-sm flex items-center justify-center z-50 hidden">
+        <div class="relative bg-dark-light/50 backdrop-blur-lg border border-primary/20 rounded-2xl p-6 max-w-2xl w-full mx-4">
+            <button id="close-modal" class="absolute top-4 right-4 text-gray-300 hover:text-primary">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+            <img id="modal-image" src="" alt="Project Image" class="w-full h-auto rounded-lg">
+        </div>
+    </div>
+
+    <!-- Statistics Section -->
+    <section class="py-20 bg-gradient-to-br from-dark-light/30 to-secondary/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 font-space">
+                    Our Success in <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Numbers</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Results that speak for themselves
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-primary to-secondary rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 group-hover:border-primary/40 transition-all duration-300">
+                        <div class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent mb-4">100+</div>
+                        <h3 class="text-xl font-semibold text-white mb-2 font-space">Projects Completed</h3>
+                        <p class="text-gray-300">Successfully delivered across various industries</p>
+                    </div>
+                </div>
+                <div class="text-center group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-secondary to-accent rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-secondary/20 rounded-2xl p-8 group-hover:border-secondary/40 transition-all duration-300">
+                        <div class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent mb-4">50+</div>
+                        <h3 class="text-xl font-semibold text-white mb-2 font-space">Happy Clients</h3>
+                        <p class="text-gray-300">Satisfied customers who trust our services</p>
+                    </div>
+                </div>
+                <div class="text-center group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-accent to-electric rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-accent/20 rounded-2xl p-8 group-hover:border-accent/40 transition-all duration-300">
+                        <div class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-accent to-electric bg-clip-text text-transparent mb-4">99%</div>
+                        <h3 class="text-xl font-semibold text-white mb-2 font-space">Success Rate</h3>
+                        <p class="text-gray-300">Projects delivered on time and within budget</p>
+                    </div>
+                </div>
+                <div class="text-center group relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-neon to-primary rounded-2xl opacity-0 group-hover:opacity-40 blur transition-opacity duration-300"></div>
+                    <div class="relative bg-dark-light/50 backdrop-blur-sm border border-neon/20 rounded-2xl p-8 group-hover:border-neon/40 transition-all duration-300">
+                        <div class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-neon to-primary bg-clip-text text-transparent mb-4">24/7</div>
+                        <h3 class="text-xl font-semibold text-white mb-2 font-space">Support</h3>
+                        <p class="text-gray-300">Round-the-clock assistance and maintenance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-primary to-secondary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 font-space">Ready to Start Your Project?</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto text-gray-200">
+                Let's create something amazing together. Contact us to discuss your project requirements
+            </p>
+            <div class="space-x-4">
+                <a href="contact.html" class="bg-gradient-to-r from-secondary to-accent hover:from-accent hover:to-secondary px-8 py-4 rounded-full text-white font-semibold transition-all transform hover:scale-105 inline-block">
+                    Start Your Project
+                </a>
+                <a href="about.html" class="border-2 border-white text-white hover:bg-white hover:text-dark px-8 py-4 rounded-full text-lg font-semibold transition-all inline-block">
+                    Learn More About Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-light/50 backdrop-blur-sm border-t border-primary/20 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="relative">
+                            <div class="w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-xl flex items-center justify-center">
+                                <span class="text-white font-bold text-xl font-space">L</span>
+                            </div>
+                            <div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-xl opacity-30 blur"></div>
+                        </div>
+                        <div>
+                            <span class="text-2xl font-bold text-white font-space">Lucknow IT</span>
+                            <div class="text-sm text-secondary font-medium">Solution</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md leading-relaxed">
+                        Leading technology service provider in Lucknow, delivering innovative solutions 
+                        for mobile apps, web development, digital marketing, and emerging technologies.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">Facebook</a>
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">Twitter</a>
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">LinkedIn</a>
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">Instagram</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-6 font-space">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-300 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="portfolio.html" class="text-gray-300 hover:text-primary transition-colors">Portfolio</a></li>
+                        <li><a href="careers.html" class="text-gray-300 hover:text-primary transition-colors">Careers</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-6 font-space">Contact Info</h3>
+                    <ul class="space-y-3">
+                        <li class="text-gray-300">📍 Lucknow, Uttar Pradesh, India</li>
+                        <li class="text-gray-300">📞 +91-9876543210</li>
+                        <li class="text-gray-300">✉️ info@lucknowitSolution.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-primary/20 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 Lucknow IT Solution. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quote Button -->
+    <a href="contact.html" id="floating-quote-btn" class="fixed bottom-6 right-6 bg-gradient-to-r from-primary to-secondary hover:from-secondary hover:to-primary px-6 py-3 rounded-full text-white font-semibold shadow-lg transition-all transform hover:scale-110 z-40">
+        Request Quote
+    </a>
+
+    <script src="assets/js/advanced-main.js"></script>
+    <script src="assets/js/portfolio.js"></script>
+    <script>
+        // Modal functionality
+        const modal = document.getElementById('image-modal');
+        const modalImage = document.getElementById('modal-image');
+        const viewDetailsButtons = document.querySelectorAll('.view-details-btn');
+        const closeModalButton = document.getElementById('close-modal');
+
+        viewDetailsButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const imageSrc = button.getAttribute('data-image');
+                modalImage.src = imageSrc;
+                modal.classList.remove('hidden');
+            });
+        });
+
+        closeModalButton.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+
+        // Close modal when clicking outside
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
